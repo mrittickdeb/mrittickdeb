@@ -1,78 +1,92 @@
 <div align="center">
 
 <!-- ANIMATED HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,30,12&height=220&section=header&text=Mrittick%20Deb&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20%7C%20Flutter%20%7C%20ML%20Engineer%20%7C%20Competitive%20Programmer&descAlignY=58&descAlign=50&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,30,12&height=220&section=header&text=Mrittick%20Deb&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Software%20Testing%20Engineer%20%40%20Econship%20%7C%20Full-Stack%20%7C%20AI%2FML%20%7C%20Mobile&descAlignY=58&descAlign=50&descSize=18" width="100%"/>
 
-<!-- TYPING ANIMATION — cycles through each identity -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=700&color=00FFD1&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=60&lines=MERN+Stack+Developer;Flutter+%26+Dart+Engineer;Machine+Learning+Engineer;Competitive+Programmer+%28Top+25%25+LeetCode%29;Security+Enthusiast+%28Top+7%25+TryHackMe%29;Open+Source+Contributor+%40+Aossie" alt="Typing SVG" />
+<!-- TYPING ANIMATION -->
+<a href="https://github.com/mrittickdeb">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=700&color=00FFD1&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=60&lines=Software+Testing+Engineer+%40+Econship;Full-Stack+%26+Real-Time+Systems+Developer;AI%2FML+%26+Agentic+RAG+Engineer;Flutter+%26+React+Native+Developer;Competitive+Programmer+(Top+25%25+LeetCode);Open+Source+Contributor+%40+Aossie" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- BADGES ROW -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=lordinsane07&label=Profile%20Views&color=00FFD1&style=for-the-badge" alt="profile views"/>
-  <img src="https://img.shields.io/github/followers/lordinsane07?label=Followers&style=for-the-badge&color=0e75b6" alt="followers"/>
-  <a href="mailto:debmrittick@gmail.com"><img src="https://img.shields.io/badge/Email-debmrittick%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=mrittickdeb&label=Profile%20Views&color=00FFD1&style=for-the-badge" alt="profile views"/>
+  <img src="https://img.shields.io/github/followers/mrittickdeb?label=Followers&style=for-the-badge&color=0e75b6" alt="followers"/>
+  <a href="mailto:debmrittick@gmail.com"><img src="https://img.shields.io/badge/Email-debmrittick%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/mrittick-deb-600763275/"><img src="https://img.shields.io/badge/LinkedIn-Mrittick%20Deb-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 </div>
 
 ---
 
-<!-- SNAKE CONTRIBUTION ANIMATION -->
-<div align="center">
-  <h2>🐍 Snake Devouring My Contributions</h2>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lordinsane07/lordinsane07/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lordinsane07/lordinsane07/output/github-contribution-grid-snake.svg"/>
-    <img alt="github-snake" src="https://raw.githubusercontent.com/lordinsane07/lordinsane07/output/github-contribution-grid-snake.svg"/>
-  </picture>
-
-</div>
-
----
-
 <!-- ABOUT ME -->
-<img align="right" alt="Coding GIF" width="360" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" alt="Coding GIF" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 ## 👨‍💻 About Me
 
 ```yaml
-name:        "Mrittick Deb"
-university:  "Lovely Professional University, Punjab"
-degree:      "B.Tech CSE — CGPA: 8.05"
-location:    "Punjab, India 🇮🇳"
-email:       "debmrittick@gmail.com"
-mobile:      "+91 98329 79267"
+name:          "Mrittick Deb"
+current_role:  "Software Testing Engineer @ Econship Tech Pvt. Ltd."
+university:    "Lovely Professional University, Punjab"
+degree:        "B.Tech CSE — GPA: 8.30 (Since Aug 2023)"
+location:      "Navi Mumbai, Maharashtra, India 🇮🇳"
+email:         "debmrittick@gmail.com"
+mobile:        "+91-9832979267"
 
-roles:
-  - "🌐 MERN Stack Developer"
-  - "🦋 Flutter / Dart Engineer"
-  - "🧠 ML Engineer (XGBoost, TensorFlow, PyTorch)"
-  - "⚔️ Competitive Programmer"
+focus:
+  - "🧪 AI-Driven Test Automation (Playwright, Appium)"
+  - "🌐 Full-Stack & Real-Time Systems (MERN, Next.js, WebRTC)"
+  - "🧠 AI/ML & Agentic RAG Pipelines (LangChain, LangGraph)"
+  - "📱 Cross-Platform Mobile (React Native, Flutter)"
+  - "⚔️ Competitive Programming (1000+ DSA Problems)"
+
+highlights:
+  - "🏆 Centific Premier Hackathon 2.0 (Aegis.ai Challengers)"
+  - "🚀 Google — The Big Code 2026 (Round 1, Top 15,000)"
+  - "🥇 Global Elite Top 25% — LeetCode Contests"
+  - "🔐 Top 7% on TryHackMe (4M+ global users)"
   - "🌍 Open Source Contributor @ Aossie"
 
-achievements:
-  - "🏆 Top 25% Globally — LeetCode Weekly Contests"
-  - "🔐 Top 7% on TryHackMe (4M+ users)"
-
-currently_building:
-  - "Deliberate — Structured Debate Platform ⚖️"
-  - "DocMind — Team Document Intelligence 🧠"
-  - "DocChat — Private Offline AI 📱"
-
-portfolio:  "https://mrittickdeb.vercel.app"
-codolio:    "https://codolio.com/profile/lordinsane"
-
-fun_fact: >
-  I fight bugs in code AND cybersecurity —
-  just two kinds of the same war 😄
+github:        "https://github.com/mrittickdeb"
+linkedin:      "https://www.linkedin.com/in/mrittick-deb-600763275/"
+medium:        "https://medium.com/@lordinsane"
 ```
 
 <br clear="right"/>
+
+---
+
+## 💼 Experience
+
+### 🧪 Software Testing Engineer (Full-Time) — **Econship Tech Private Limited**
+> *Sep 2026 – Present · Navi Mumbai, Maharashtra (On-site)*
+- **AI Test Automation:** Built end-to-end web and mobile automation frameworks with AI-assisted test generation and self-healing flows.
+- **API & Data Engineering:** Automated REST API validation suites and complex SQL verification checks to safeguard backend integrity.
+- **Dev Tooling:** Engineered reusable test utilities and fixtures to accelerate debugging and streamline CI releases.
+- **Tech:** `Playwright` `Appium` `TypeScript` `JavaScript` `Python` `MySQL` `SSMS` `Postman API` `Claude Code`
+
+### 💻 Software Development Intern (Full-Stack Developer) — **AASAMEDCHEM**
+> *Jun 2026 – Aug 2026 · Jalandhar, Punjab*
+- **Documentation & Notifications:** Authored **7 mentorship docs** and integrated a real-time admin notification engine across the marketplace using **Pusher WebSockets**.
+- **Broadcast & Chat Systems:** Built an admin broadcast engine, direct chat routing, **order lifecycle tracking**, and role-based access controls.
+- **Optimization & Bug Fixes:** Implemented a **debounced abort fetcher** to resolve query race conditions, and fixed Pusher duplication, UI layouts, merge conflicts, and **unit conversion logic**.
+- **Tech:** `Next.js` `TypeScript` `Prisma` `Neon Postgres` `NextAuth.js` `Pusher` `Zod`
+
+### 🏥 Full-Stack Developer (Contract) — **Rmia Health Care (OPC) Pvt. Ltd.**
+> *Dec 2025 – Mar 2026 · Remote*
+- **Product Development:** Built **RMDOCTO**, a healthcare app with OTP auth for **100+ staff** and real-time tracking.
+- **Backend & Dashboard:** Built APIs for inventory, rosters, and attendance logs, cutting manual effort by **~60%**.
+- **Links:** [GitHub](https://github.com/Rajeshmia/RMDocto) · [Live Site](https://rmdocto.in) · [Play Store](https://play.google.com/store/apps/details?id=com.sureshsau2004.RMDOCTO)
+- **Tech:** `MongoDB` `Node.js` `Next.js` `Express.js` `React Native` `Tailwind CSS`
+
+### 🌍 Open-Source Flutter Contributor — **Aossie (Resonate App)**
+> *Nov 2025 – Apr 2026 · Remote*
+- **UI Engineering:** Delivered reusable Flutter UI components per **Material Design 3**, improving codebase consistency.
+- **Bug Resolution:** Fixed **3+** critical widget tree defects — layout overflow, state, and gesture issues.
+- **Contribution:** Raised **3 PRs** via structured GitHub workflows with well-documented fixes.
 
 ---
 
@@ -82,61 +96,102 @@ fun_fact: >
 
 ### 💻 Languages
 <p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
 </p>
 
-### 🌐 Web / Full Stack — MERN
+### 🎨 Frontend & Mobile
 <p>
-  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React.js_18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
+  <img src="https://img.shields.io/badge/Flutter_3.13+-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Bloc-02569B?style=for-the-badge&logoColor=white" alt="Bloc"/>
+  <img src="https://img.shields.io/badge/Riverpod-009688?style=for-the-badge&logoColor=white" alt="Riverpod"/>
+  <img src="https://img.shields.io/badge/Hive-FFC107?style=for-the-badge&logoColor=black" alt="Hive"/>
 </p>
 
-### 🦋 Mobile — Flutter
+### ⚙️ Backend & Real-Time
 <p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Node.js_18+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/RESTful_API-005571?style=for-the-badge&logoColor=white" alt="RESTful API"/>
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSocket"/>
+  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC"/>
+  <img src="https://img.shields.io/badge/BullMQ-D32F2F?style=for-the-badge&logoColor=white" alt="BullMQ"/>
+  <img src="https://img.shields.io/badge/LiveKit-000000?style=for-the-badge&logoColor=white" alt="LiveKit"/>
+  <img src="https://img.shields.io/badge/Yjs-3B82F6?style=for-the-badge&logoColor=white" alt="Yjs"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+  <img src="https://img.shields.io/badge/OAuth_2.0-3C4043?style=for-the-badge&logoColor=white" alt="OAuth 2.0"/>
 </p>
 
-### 🧠 Machine Learning
+### 🗄️ Databases
 <p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-006600?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/SQLite%2FSQLCipher-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite/SQLCipher"/>
+  <img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logoColor=white" alt="SSMS"/>
 </p>
 
-### 🗄️ Databases & Cloud
+### 🔧 DevOps & Tooling
 <p>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logoColor=white" alt="Claude Code"/>
 </p>
 
-### 🔧 Tools & DevOps
+### 🧪 Testing
 <p>
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
+  <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white" alt="Appium"/>
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest"/>
+  <img src="https://img.shields.io/badge/Postman_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman API"/>
+</p>
+
+### 🧠 AI/ML
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
+  <img src="https://img.shields.io/badge/RAG_Pipelines-4F46E5?style=for-the-badge&logoColor=white" alt="RAG Pipelines"/>
 </p>
 
 </div>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. [PrepSync — Real-Time AI Interview Simulation & Collaboration Platform](https://github.com/mrittickdeb/PrepSync)
+> *Feb 2026* · `React.js` `Node.js` `MongoDB` `Redis` `WebRTC` `LiveKit` `Yjs CRDT` `Groq` `Judge0` `Docker`
+- Architected dual-video infrastructure using native **WebRTC** for 1-on-1 rooms and **LiveKit SFU** for study lounges.
+- Built distributed **Node.js** backend with **Yjs CRDT** collaborative editor, **Redis pub/sub**, and **Judge0** sandboxed execution.
+- Integrated **Groq Llama 3.3 70B** async pipeline generating **6-dimension rubric-scored reports in <10s**.
+
+### 2. [ResearchGPT — Agentic RAG System for Large-Scale Research Synthesis](https://github.com/mrittickdeb/ResearchGPT)
+> *Mar 2026* · `React.js` `Node.js` `MongoDB` `Redis` `OpenAI API` `LangChain` `RAG Pipeline` `Docker` `Nginx`
+- Engineered **React.js** frontend with agentic query UI, streaming LLM responses, and markdown-rendered citation cards.
+- Constructed **Node.js** REST API with RAG pipeline, **OpenAI embeddings**, **MongoDB Atlas Vector Search**, and JWT auth.
+- Deployed via **Docker + Nginx** with **Redis semantic cache** achieving **<3s end-to-end latency**.
+
+### 3. [AI-Powered Leave Management — Multi-Tenant RBAC Workflow Engine](https://github.com/mrittickdeb/Leave-Manager)
+> *Jan 2026* · `React.js` `Node.js` `MongoDB` `Socket.io` `Redis` `PostgreSQL` `Cloudinary` `Docker`
+- Designed **React** dashboard with role-based views (Admin/Manager/Employee) and live status notifications.
+- Built **Node.js** REST API with JWT + RBAC middleware, Cloudinary file uploads, and **AES-256** encrypted storage.
+- Architected **Socket.io** real-time alerts with **<500ms** delivery, Redis offline queuing, and Brevo SMTP email fallback.
 
 ---
 
@@ -144,29 +199,32 @@ fun_fact: >
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lordinsane07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=lordinsane07&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrittickdeb&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=mrittickdeb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordinsane07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lordinsane07&theme=tokyonight&utcOffset=5.5" />
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrittickdeb&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mrittickdeb&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Achievements & Certifications
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lordinsane07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" width="100%"/>
-</div>
+### 🏅 Achievements
+- **Centific Premier Hackathon 2.0** *(Aegis.ai Challengers)* — Cleared AI Systems Engineering hiring test; invited to build production-grade AI agents at Centific, Hyderabad.
+- **The Big Code 2026 by Google** — Advanced to **Round 1**, ranked among the **Top 15,000** participants nationwide.
+- **Competitive Programming** — **Global Elite Top 25%** on LeetCode with **1000+ DSA problems** solved across LeetCode, Codeforces & GeeksforGeeks.
+- **TryHackMe** — Ranked **Top 7% among 4M+ global users** with strong command over Networks, Linux & Web Security.
 
----
-
-## 📈 Contribution Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lordinsane07&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-</div>
+### 📜 Certifications
+| Certification | Issuer | Date |
+|---|---|---|
+| **Oracle Data Platform 2025 Foundations Associate** | Oracle Cloud Infrastructure | Feb 2026 |
+| **Oracle Certified AI Foundations Associate** | Oracle Cloud Infrastructure | Oct 2025 |
+| **Cloud Computing** | NPTEL IIT Kharagpur | May 2025 |
 
 ---
 
@@ -174,229 +232,51 @@ fun_fact: >
 
 <div align="center">
 
-> *I don't just build products — I solve hard problems. Here's the proof.*
+[![LeetCode Stats](https://leetcard.jacoblin.cool/debmrittick?theme=dark&font=Fira+Code&ext=heatmap)](https://leetcode.com/u/debmrittick/)
 
-### 📊 Skill Breakdown
-
-```
-Data Structures & Algorithms
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  Arrays & Strings          ████████████████████  Expert
-  Trees & Graphs            ███████████████░░░░░  Advanced
-  Dynamic Programming       ██████████████░░░░░░  Advanced
-  Binary Search             ████████████████████  Expert
-  Sliding Window / Two Ptr  ████████████████████  Expert
-  Recursion & Backtracking  █████████████░░░░░░░  Proficient
-  Heaps & Priority Queues   ████████████░░░░░░░░  Proficient
-  Bit Manipulation          ███████████░░░░░░░░░  Proficient
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  Language of Choice: C++ (competitive) / Python (ML)
-```
-
-### 🎯 Numbers That Matter
-
-| Metric | Value |
-|---|---|
-| 🟨 LeetCode Rating | **1511** — Top 25% Globally |
-| 🟨 LeetCode Solved | **411 problems** |
-| 🟨 LeetCode Streak | **119 max streak** · **173 active days** · **565 submissions/year** |
-| 🏅 LeetCode Badges | **100 Days Badge** (Active) · **3× 50 Days Badge** |
-| 🟩 GFG Coding Score | **1362** — Institute Rank **276** |
-| 🟩 GFG Problems | **379 problems** |
-| 🔴 Striver SDE Sheet | **366 / 455** questions done |
-| 🔵 Codeforces | Rating **365** — actively competing |
-| 🔐 TryHackMe | **Top 7%** of 4M+ global users |
-| 📦 Total Solved | **1,156+ problems** across all platforms |
-
-### 🏷️ Topics I Can Be Interviewed On
-
-<p>
-  <img src="https://img.shields.io/badge/Arrays-00897B?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Strings-00ACC1?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linked_Lists-1E88E5?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Binary_Search-7E57C2?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Trees-43A047?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BST-66BB6A?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Graphs-FB8C00?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BFS_%2F_DFS-FFA726?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dynamic_Programming-E53935?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Greedy-EF5350?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Recursion-8D6E63?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Backtracking-795548?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Heaps-5E35B1?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sliding_Window-039BE5?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Two_Pointers-0288D1?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bit_Manipulation-558B2F?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Stacks_%2F_Queues-F4511E?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tries-6D4C41?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Segment_Trees-37474F?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Disjoint_Set-00695C?style=flat-square&logoColor=white"/>
-</p>
+| 🏟️ Platform | 🔗 Profile | 🏆 Highlight |
+|---|---|---|
+| 🟨 **LeetCode** | [debmrittick](https://leetcode.com/u/debmrittick/) | 🥇 Global Elite Top 25% |
+| 🟩 **GeeksforGeeks** | [lord_insane](https://www.geeksforgeeks.org/user/lord_insane/) | 1000+ total DSA solved |
+| 🔵 **Codeforces** | [lord_insane](https://codeforces.com/profile/lord_insane) | Active Competitor |
+| 🔴 **TakeUForward** | [lord_insane](https://takeuforward.org/profile/lord_insane) | Striver SDE Sheet |
+| 🔐 **TryHackMe** | [lord_insane](https://tryhackme.com/p/lord_insane) | 🏅 Top 7% of 4M+ users |
 
 </div>
 
 ---
 
-## ⚔️ Competitive Programming
+## ✍️ Technical Writing
 
-<div align="center">
+I write deep dives on backend engineering, distributed systems, and production trade-offs on [Medium](https://medium.com/@lordinsane) and [LinkedIn](https://www.linkedin.com/in/mrittick-deb-600763275/):
 
-### 🟨 LeetCode — Rating 1511 · 411 Problems · Global Top 25% 🏅
-[![LeetCode](https://leetcard.jacoblin.cool/lord_insane?theme=dark&font=Fira+Code&ext=heatmap)](https://leetcode.com/u/lord_insane/)
-
-### 🔵 Codeforces — Rating 365
-[![Codeforces](https://codeforces-readme-stats.vercel.app/api/card?username=lord_insane&theme=dark)](https://codeforces.com/profile/lord_insane)
-
-<br/>
-
-| 🏟️ Platform | 🔗 Profile | 📊 Rating | ✅ Solved | 🏆 Rank |
-|---|---|---|---|---|
-| 🟨 **LeetCode** | [lord_insane](https://leetcode.com/u/lord_insane/) | **1511** | **411** | 🥇 Global Top 25% |
-| 🟩 **GeeksForGeeks** | [lord_insane](https://www.geeksforgeeks.org/user/lord_insane/) | Score **1362** | **379** | 🏛️ Institute Rank **276** |
-| 🔵 **Codeforces** | [lord_insane](https://codeforces.com/profile/lord_insane) | **365** | — | Active |
-| 🔴 **TakeUForward** | [lord_insane](https://takeuforward.org/profile/lord_insane) | — | **366** | DSA Striver Sheet |
-| 🔐 **TryHackMe** | [lord_insane](https://tryhackme.com/p/lord_insane) | — | — | 🏅 Top 7% of 4M+ |
-
-```
-📊 Total Problems Solved Across All Platforms:  411 + 379 + 366 = 1,156+ problems
-```
-
-</div>
-
----
-
-## 🚀 Currently Building — 3 Products
-
-<div align="center">
-
-> 🔨 *These are live, actively in-development products — not just side projects.*
-
----
-
-### ⚖️ Deliberate — Structured Debate Platform
-> *2026 · Full Stack · Flutter + Node.js*
-
-**The antidote to toxic social media discourse.** No likes, no followers, no rage-bait — just structured arguments, evidence, logic scoring, and real-time fallacy detection.
-
-**Stack:** `Flutter` `Dart` `Node.js` `Express.js` `MongoDB` `Socket.io`
-
-| Feature | What it does |
-|---|---|
-| 🏗️ Structured Arguments | Thesis → Body → Evidence — forces thinking before posting |
-| ⏱️ Cooldown System | Anti-impulsive timer escalates on emotional / fallacious posts |
-| 🧮 Quality Scoring | Evidence (30%) + Logic (25%) + Peer (20%) + Engagement + Novelty |
-| 🚨 Fallacy Detector | Real-time: Ad hominem, Straw man, False dilemma & 5 more |
-| 🌳 Argument Graph | Visual tree showing full support/oppose debate structure |
-| 📋 Debate Summaries | Auto-generated key arguments from both sides |
-
----
-
-### 🧠 DocMind — Team Document Intelligence
-> *2026 · Web App · RAG + Real-time Collaboration*
-
-**Your company's smart research assistant.** Search 5,000 documents in 30 seconds, get cited answers, and have your whole team on the same page — in real-time.
-
-**Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `WebSocket` `Vector DB` `LLM APIs`
-
-| Feature | What it does |
-|---|---|
-| 🔍 Hybrid Search | Semantic + keyword search across ALL company documents |
-| 🤝 Real-time Collaboration | Live highlights & answers synced across the whole team |
-| 🧩 Complex Reasoning | Combines multiple docs for multi-step answers |
-| 📎 Source Citations | Every answer links to the exact source document + page |
-| 💰 Cost Intelligence | Smart caching → 68% savings on AI API costs |
-| 📊 Analytics Dashboard | Queries answered, cost per question, team usage insights |
-
----
-
-### 📱 DocChat — Private Offline AI Assistant
-> *2026 · Mobile App · Flutter + On-Device AI*
-
-**Your personal secret-keeping AI.** Runs entirely on your phone — no internet, no cloud, zero data ever leaving your device. HIPAA-ready for doctors, lawyers, executives.
-
-**Stack:** `Flutter` `Dart` `Whisper (on-device)` `Gemma 2B` `Silero TTS` `AES-256`
-
-| Feature | What it does |
-|---|---|
-| ✈️ Fully Offline | AI runs ON your device — works on flights, remote areas |
-| 🔐 Zero Data Transmission | Nothing ever leaves your device — ever |
-| 🎙️ Voice I/O | Speak questions, hear answers — fully on-device |
-| 🔄 Smart Sync | Offline queue syncs automatically when back online |
-| 🧠 Learns You | Personalizes responses to your preferences over time |
-| 🌍 Multi-language | Ask in any language, get answers in your language |
-
-</div>
+- **Distributed Systems:** Event-driven architecture consistency, distributed locking & fencing tokens (Redis)
+- **Databases & Protocols:** PostgreSQL internals (Query Planner, MVCC, WAL), gRPC over HTTP/2 load balancing, HTTP/1.1 vs HTTP/2 & TLS
+- **Realtime & Web:** WebRTC NAT traversal (ICE/STUN/TURN), caching strategies & stampede prevention, OpenTelemetry tracing, SSR hydration
 
 ---
 
 ## 🌐 Connect With Me
 
 <div align="center">
-
-### 🔗 Social & Professional
-  <a href="https://linkedin.com/in/mrittickdeb">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/mrittick-deb-600763275/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/lordinsane07">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/mrittickdeb">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="mailto:debmrittick@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://mrittickdeb.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+  <a href="https://drive.google.com/file/d/1qC_7nyLTEuOWBGeZmZH8K4oEkFQ6Ll8X/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white" alt="Resume"/>
   </a>
-  <a href="https://drive.google.com/file/d/1_FEBGENCVMRITTICKDEB/view">
-    <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white"/>
+  <a href="https://medium.com/@lordinsane">
+    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
   </a>
-
-### ⚔️ Competitive Programming
-  <a href="https://leetcode.com/u/lord_insane/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  <a href="https://leetcode.com/u/debmrittick/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
-  <a href="https://codeforces.com/profile/lord_insane">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
-  </a>
-  <a href="https://www.geeksforgeeks.org/user/lord_insane/">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-  </a>
-  <a href="https://takeuforward.org/profile/lord_insane">
-    <img src="https://img.shields.io/badge/TakeUForward-FF6B35?style=for-the-badge&logoColor=white"/>
-  </a>
-  <a href="https://www.codechef.com/users/lord_insane">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
-  <a href="https://tryhackme.com/p/lord_insane">
-    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
-  </a>
-
-### 🏆 Portfolio & Stats
-  <a href="https://codolio.com/profile/lordinsane">
-    <img src="https://img.shields.io/badge/Codolio-6C63FF?style=for-the-badge&logoColor=white"/>
-  </a>
-  <a href="https://www.hackerrank.com/profile/debmrittick">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-  </a>
-  <a href="https://kaggle.com/mrittickdeb">
-    <img src="https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white"/>
-  </a>
-
-</div>
-
----
-
-## 💭 Dev Quote of the Day
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%"/>
-</div>
-
----
-
-## 😄 Random Dev Joke
-
-<div align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Jokes Card"/>
 </div>
 
 ---
@@ -405,7 +285,7 @@ Data Structures & Algorithms
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,30,12&height=130&section=footer&animation=twinkling" width="100%"/>
 
 <div align="center">
-  <sub>⭐ Star my repos if they helped you! ⭐</sub>
+  <sub>⭐ Star my repos if you found them useful! ⭐</sub>
   <br/>
-  <sub>Built with ❤️ from Punjab, India 🇮🇳 — by <b>Mrittick Deb</b></sub>
+  <sub>Built with ❤️ by <b>Mrittick Deb</b></sub>
 </div>
