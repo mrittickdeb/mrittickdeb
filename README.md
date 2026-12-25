@@ -215,6 +215,14 @@ medium:        "https://medium.com/@lordinsane"
 
 <img width="98%" src="https://ghchart.rshah.org/00FFD1/mrittickdeb" alt="GitHub Contribution Heatmap" />
 
+### 🐍 Snake Devouring My Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrittickdeb/mrittickdeb/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrittickdeb/mrittickdeb/output/github-contribution-grid-snake.svg"/>
+  <img alt="github-snake" src="https://raw.githubusercontent.com/mrittickdeb/mrittickdeb/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
 </div>
 
 ---
