@@ -199,13 +199,21 @@ medium:        "https://medium.com/@lordinsane"
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrittickdeb&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mrittickdeb&theme=tokyonight" alt="GitHub Profile Details" />
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mrittickdeb&theme=tokyonight" alt="GitHub Stats" />
 <img width="49%" src="https://streak-stats.demolab.com/?user=mrittickdeb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrittickdeb&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mrittickdeb&theme=tokyonight" alt="Top Languages" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mrittickdeb&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
+
+### 🟩 Contribution Heatmap
+
+<img width="98%" src="https://ghchart.rshah.org/00FFD1/mrittickdeb" alt="GitHub Contribution Heatmap" />
 
 </div>
 
@@ -232,11 +240,11 @@ medium:        "https://medium.com/@lordinsane"
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/debmrittick?theme=dark&font=Fira+Code&ext=heatmap)](https://leetcode.com/u/debmrittick/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/lord_insane?theme=dark&font=Fira+Code&ext=heatmap)](https://leetcode.com/u/lord_insane/)
 
 | 🏟️ Platform | 🔗 Profile | 🏆 Highlight |
 |---|---|---|
-| 🟨 **LeetCode** | [debmrittick](https://leetcode.com/u/debmrittick/) | 🥇 Global Elite Top 25% |
+| 🟨 **LeetCode** | [lord_insane](https://leetcode.com/u/lord_insane/) | 🥇 Global Elite Top 25% |
 | 🟩 **GeeksforGeeks** | [lord_insane](https://www.geeksforgeeks.org/user/lord_insane/) | 1000+ total DSA solved |
 | 🔵 **Codeforces** | [lord_insane](https://codeforces.com/profile/lord_insane) | Active Competitor |
 | 🔴 **TakeUForward** | [lord_insane](https://takeuforward.org/profile/lord_insane) | Striver SDE Sheet |
@@ -268,13 +276,13 @@ I write deep dives on backend engineering, distributed systems, and production t
   <a href="mailto:debmrittick@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://drive.google.com/file/d/1qC_7nyLTEuOWBGeZmZH8K4oEkFQ6Ll8X/view?usp=sharing">
+  <a href="https://drive.google.com/file/d/1r54wCGia9axjqGmvNb7iHxcHk2pC6W_S/view?usp=sharing">
     <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white" alt="Resume"/>
   </a>
   <a href="https://medium.com/@lordinsane">
     <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
   </a>
-  <a href="https://leetcode.com/u/debmrittick/">
+  <a href="https://leetcode.com/u/lord_insane/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
 </div>
